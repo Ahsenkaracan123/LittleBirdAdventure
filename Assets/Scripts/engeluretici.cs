@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class engeluretici : MonoBehaviour
 {
-    public GameObject engelPrefab; // Doðuracaðýmýz odun þablonu
+    public GameObject engelPrefab; // Üretilecek engel þablonu
     public float uretimSuresi = 2f; // Kaç saniyede bir yeni odun gelsin?
     private float zamanlayici = 0f;
     public float yukseklikAraligi = 2f; // Odunlarýn aþaðý-yukarý rastgele çýkmasý.
