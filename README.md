@@ -5,7 +5,7 @@ Bu proje, mobil platformlar için Unity motoru kullanılarak geliştirilmiş 2D 
 ## 🚀 Özellikler
 * **Mobil Uyumlu Arayüz:** Farklı mobil ekran çözünürlüklerine uyumlu dinamik Canvas yapısı.
 * **Akıcı Mekanikler:** Tamamen mobil öncelikli tasarlanmış kontrol ve oynanış yapısı.
-* **Web Desteği:** Itch.io üzerinden tarayıcı tabanlı (HTML5) oynanabilirlik.
+
 
 ## 🛠️ Kullanılan Teknolojiler
 * **Oyun Motoru:** Unity
