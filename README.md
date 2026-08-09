@@ -31,8 +31,10 @@
 ---
 ## 🔒 Copyright & License
 
-© 2026 Ahsen Karacan. All rights reserved.  
+© 2026 Ahsen Karacan. All rights reserved.
+
 This project and its source code are proprietary and protected under standard copyright law. Authorized viewing only; no reproduction, redistribution, or commercial use is permitted without explicit permission.
+
 ---
 
 ## 👩‍💻 Author
