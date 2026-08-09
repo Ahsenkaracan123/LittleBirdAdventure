@@ -1,16 +1,44 @@
-# Little Bird Adventure 🐦
+# Little Bird Adventure 🐦✨
 
-Bu proje, mobil platformlar için Unity motoru kullanılarak geliştirilmiş 2D bir dikey/ilerlemeli macera oyunudur. Proje kapsamında oyun mekanikleri, UI ölçeklendirme ve mobil cihaz optimizasyonları üzerine çalışılmıştır.
+**Little Bird Adventure** is a 2D vertical side-scroller mobile adventure game developed with the Unity Game Engine. This project focuses on implementing robust game mechanics, dynamic UI scaling across various mobile resolutions, mobile hardware optimization, and seamless user experience.
 
-## 🚀 Özellikler
-* **Mobil Uyumlu Arayüz:** Farklı mobil ekran çözünürlüklerine uyumlu dinamik Canvas yapısı.
-* **Akıcı Mekanikler:** Tamamen mobil öncelikli tasarlanmış kontrol ve oynanış yapısı.
+---
 
+## 🚀 Key Features
 
-## 🛠️ Kullanılan Teknolojiler
-* **Oyun Motoru:** Unity
-* **Programlama Dili:** C#
-* **Platform:** Android / WebGL
+* **Mobile-Responsive UI:** Built with a dynamic Canvas system to automatically adapt to various mobile screen resolutions and aspect ratios.
+* **Smooth Controls & Gameplay:** Mobile-first touch control mechanics tailored for an intuitive gameplay experience.
+* **Level & Game Progression:** End-to-end game flow from start screens to gameplay loops and game over states.
+* **Performance Optimization:** Optimized asset usage, physics calculations, and frame rates for smooth performance on Android devices.
 
-## 🎮 Nasıl Oynanır?
-Oyun, mobil cihazlar üzerinde dokunmatik kontrollerle (veya tarayıcı üzerinde test için) oynanabilir. Ana ekrandaki **START** butonuna basarak oyunu başlatabilir ve küçük kuşun macerasına ortak olabilirsiniz.
+---
+
+## 🛠️ Tech Stack & Tools
+
+* **Game Engine:** Unity (2D)
+* **Programming Language:** C#
+* **Shaders & Rendering:** ShaderLab / HLSL
+* **Target Platform:** Android (Google Play Store)
+
+---
+
+## 🎮 How to Play
+
+1. Currently in**Closed Testing** on Google Play Console.
+2. Tap the **START** button on the main menu to begin the journey.
+3. Use the on-screen touch controls to navigate the little bird through obstacles and score as high as possible!
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👩‍💻 Author
+
+Developed with  by **Ahsen Karacan** 🌸
+* Computer Engineering Student @ Süleyman Demirel University
+* [LinkedIn Profile](https://www.linkedin.com/in/ahsen-karacan/)
+*
