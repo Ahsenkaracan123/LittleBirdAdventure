@@ -29,6 +29,11 @@
 3. Use the on-screen touch controls to navigate the little bird through obstacles and score as high as possible!
 
 ---
+## 🔒 Copyright & License
+
+© 2026 Ahsen Karacan. All rights reserved.  
+This project and its source code are proprietary and protected under standard copyright law. Authorized viewing only; no reproduction, redistribution, or commercial use is permitted without explicit permission.
+---
 
 ## 👩‍💻 Author
 
