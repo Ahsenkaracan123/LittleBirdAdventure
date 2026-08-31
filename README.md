@@ -27,6 +27,7 @@
 1. Live on Google Play Store.
 2. Tap the **START** button on the main menu to begin the journey.
 3. Use the on-screen touch controls to navigate the little bird through obstacles and score as high as possible!
+4. ​Level Progression: Journey through 3 distinct stages starting from lush forests (0-20), moving up to the clouds / sky (20-40), and finally reaching deep space (40+).
 
 ---
 ## 🔒 Copyright & License
