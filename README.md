@@ -24,7 +24,7 @@
 
 ## 🎮 How to Play
 
-1. Currently in**Closed Testing** on Google Play Console.
+1. Live on Google Play Store.
 2. Tap the **START** button on the main menu to begin the journey.
 3. Use the on-screen touch controls to navigate the little bird through obstacles and score as high as possible!
 
